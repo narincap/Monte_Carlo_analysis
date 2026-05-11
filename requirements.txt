@@ -9,6 +9,9 @@ numpy>=1.24.0
 
 # Financial Data
 yfinance>=0.2.28
+# TradingView (unofficial, install from git):
+#   pip install git+https://github.com/rongardF/tvdatafeed.git
+tvdatafeed @ git+https://github.com/rongardF/tvdatafeed.git
 
 # Scientific Computing
 scipy>=1.10.0
